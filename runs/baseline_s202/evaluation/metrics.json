@@ -1,0 +1,409 @@
+{
+  "n": 10000,
+  "accuracy": 0.8281,
+  "loss": 0.4996866208076477,
+  "classes": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "per_class_accuracy": {
+    "airplane": 0.842,
+    "automobile": 0.925,
+    "bird": 0.827,
+    "cat": 0.644,
+    "deer": 0.802,
+    "dog": 0.686,
+    "frog": 0.87,
+    "horse": 0.888,
+    "ship": 0.892,
+    "truck": 0.905
+  },
+  "class_support": {
+    "airplane": 1000,
+    "automobile": 1000,
+    "bird": 1000,
+    "cat": 1000,
+    "deer": 1000,
+    "dog": 1000,
+    "frog": 1000,
+    "horse": 1000,
+    "ship": 1000,
+    "truck": 1000
+  },
+  "confusion": [
+    [
+      842,
+      9,
+      54,
+      10,
+      8,
+      1,
+      1,
+      7,
+      37,
+      31
+    ],
+    [
+      11,
+      925,
+      5,
+      0,
+      0,
+      2,
+      5,
+      1,
+      8,
+      43
+    ],
+    [
+      35,
+      2,
+      827,
+      31,
+      30,
+      17,
+      34,
+      14,
+      6,
+      4
+    ],
+    [
+      21,
+      4,
+      92,
+      644,
+      40,
+      91,
+      41,
+      41,
+      13,
+      13
+    ],
+    [
+      10,
+      2,
+      75,
+      30,
+      802,
+      11,
+      31,
+      34,
+      3,
+      2
+    ],
+    [
+      10,
+      1,
+      62,
+      124,
+      34,
+      686,
+      14,
+      59,
+      2,
+      8
+    ],
+    [
+      7,
+      1,
+      61,
+      25,
+      11,
+      4,
+      870,
+      9,
+      7,
+      5
+    ],
+    [
+      13,
+      0,
+      35,
+      19,
+      25,
+      12,
+      2,
+      888,
+      1,
+      5
+    ],
+    [
+      43,
+      19,
+      14,
+      10,
+      3,
+      0,
+      0,
+      2,
+      892,
+      17
+    ],
+    [
+      14,
+      50,
+      7,
+      6,
+      0,
+      0,
+      2,
+      5,
+      11,
+      905
+    ]
+  ],
+  "top_confusions": [
+    {
+      "true": "dog",
+      "pred": "cat",
+      "count": 124,
+      "row_rate": 0.124
+    },
+    {
+      "true": "cat",
+      "pred": "bird",
+      "count": 92,
+      "row_rate": 0.092
+    },
+    {
+      "true": "cat",
+      "pred": "dog",
+      "count": 91,
+      "row_rate": 0.091
+    },
+    {
+      "true": "deer",
+      "pred": "bird",
+      "count": 75,
+      "row_rate": 0.075
+    },
+    {
+      "true": "dog",
+      "pred": "bird",
+      "count": 62,
+      "row_rate": 0.062
+    },
+    {
+      "true": "frog",
+      "pred": "bird",
+      "count": 61,
+      "row_rate": 0.061
+    },
+    {
+      "true": "dog",
+      "pred": "horse",
+      "count": 59,
+      "row_rate": 0.059
+    },
+    {
+      "true": "airplane",
+      "pred": "bird",
+      "count": 54,
+      "row_rate": 0.054
+    },
+    {
+      "true": "truck",
+      "pred": "automobile",
+      "count": 50,
+      "row_rate": 0.05
+    },
+    {
+      "true": "automobile",
+      "pred": "truck",
+      "count": 43,
+      "row_rate": 0.043
+    }
+  ],
+  "error_examples": [
+    {
+      "index": 2767,
+      "true": "dog",
+      "pred": "cat",
+      "confidence": 0.9786607027053833
+    },
+    {
+      "index": 8598,
+      "true": "cat",
+      "pred": "bird",
+      "confidence": 0.999001681804657
+    },
+    {
+      "index": 7549,
+      "true": "cat",
+      "pred": "dog",
+      "confidence": 0.9883798360824585
+    },
+    {
+      "index": 3443,
+      "true": "deer",
+      "pred": "bird",
+      "confidence": 0.9979008436203003
+    },
+    {
+      "index": 4463,
+      "true": "dog",
+      "pred": "bird",
+      "confidence": 0.9881574511528015
+    },
+    {
+      "index": 3785,
+      "true": "frog",
+      "pred": "bird",
+      "confidence": 0.9711515307426453
+    }
+  ],
+  "gradcam_examples": [
+    {
+      "index": 6690,
+      "true": "dog",
+      "pred": "dog",
+      "confidence": 0.9062056541442871
+    },
+    {
+      "index": 2787,
+      "true": "cat",
+      "pred": "cat",
+      "confidence": 0.8153146505355835
+    },
+    {
+      "index": 2767,
+      "true": "dog",
+      "pred": "cat",
+      "confidence": 0.9786607027053833
+    },
+    {
+      "index": 8598,
+      "true": "cat",
+      "pred": "bird",
+      "confidence": 0.999001681804657
+    }
+  ],
+  "checkpoint_epoch": 23,
+  "reference_run": null,
+  "checkpoint_sha256": "7fe1de8e0ea00044aaea64afd87828e1e9a0c55c641b607e99d260227600328e",
+  "reference_sha256": null,
+  "occlusion_examples": [
+    {
+      "index": 6690,
+      "true": "dog",
+      "pred": "dog",
+      "confidence": 0.9062056541442871,
+      "target": "dog",
+      "input_height": 32,
+      "input_width": 32,
+      "block_side": 8,
+      "stride": 4,
+      "target_logit": 2.6439573764801025,
+      "cam_has_spatial_contrast": true,
+      "high": {
+        "top": 8,
+        "left": 8,
+        "cam_mean": 0.7895072102546692,
+        "target_logit": 0.20456509292125702,
+        "logit_drop": 2.4393922835588455
+      },
+      "low": {
+        "top": 20,
+        "left": 24,
+        "cam_mean": 8.60377331264317e-05,
+        "target_logit": 3.7640187740325928,
+        "logit_drop": -1.1200613975524902
+      }
+    },
+    {
+      "index": 2787,
+      "true": "cat",
+      "pred": "cat",
+      "confidence": 0.8153146505355835,
+      "target": "cat",
+      "input_height": 32,
+      "input_width": 32,
+      "block_side": 8,
+      "stride": 4,
+      "target_logit": 0.21721921861171722,
+      "cam_has_spatial_contrast": true,
+      "high": {
+        "top": 20,
+        "left": 8,
+        "cam_mean": 0.7919102311134338,
+        "target_logit": -1.230725884437561,
+        "logit_drop": 1.4479451030492783
+      },
+      "low": {
+        "top": 8,
+        "left": 0,
+        "cam_mean": 0.0001809383393265307,
+        "target_logit": 1.02618408203125,
+        "logit_drop": -0.8089648634195328
+      }
+    },
+    {
+      "index": 2767,
+      "true": "dog",
+      "pred": "cat",
+      "confidence": 0.9786607027053833,
+      "target": "cat",
+      "input_height": 32,
+      "input_width": 32,
+      "block_side": 8,
+      "stride": 4,
+      "target_logit": 3.3323757648468018,
+      "cam_has_spatial_contrast": true,
+      "high": {
+        "top": 8,
+        "left": 4,
+        "cam_mean": 0.6713045835494995,
+        "target_logit": -0.060528311878442764,
+        "logit_drop": 3.3929040767252445
+      },
+      "low": {
+        "top": 0,
+        "left": 24,
+        "cam_mean": 0.0,
+        "target_logit": 3.805091619491577,
+        "logit_drop": -0.4727158546447754
+      }
+    },
+    {
+      "index": 8598,
+      "true": "cat",
+      "pred": "bird",
+      "confidence": 0.999001681804657,
+      "target": "bird",
+      "input_height": 32,
+      "input_width": 32,
+      "block_side": 8,
+      "stride": 4,
+      "target_logit": 7.306612491607666,
+      "cam_has_spatial_contrast": true,
+      "high": {
+        "top": 16,
+        "left": 20,
+        "cam_mean": 0.7623374462127686,
+        "target_logit": 5.758890628814697,
+        "logit_drop": 1.5477218627929688
+      },
+      "low": {
+        "top": 0,
+        "left": 12,
+        "cam_mean": 0.010356328450143337,
+        "target_logit": 6.8913421630859375,
+        "logit_drop": 0.4152703285217285
+      }
+    }
+  ],
+  "occlusion_protocol": {
+    "coordinates": "0-based top-left in model-input pixels",
+    "fill": "normalized zero (preprocessing channel means)",
+    "selection": "highest CAM mean versus lowest CAM mean among disjoint grid squares",
+    "limitation": "Local content and brightness changes can affect logits independently of CAM rank."
+  }
+}

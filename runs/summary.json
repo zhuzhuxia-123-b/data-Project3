@@ -1,0 +1,127 @@
+{
+  "ablation": [
+    {
+      "name": "baseline",
+      "run": "runs/baseline_s101",
+      "val_acc": 0.8304,
+      "epoch": 21,
+      "parameters": 105922,
+      "seconds": 74.07218301296234
+    },
+    {
+      "name": "attention",
+      "run": "runs/attention_s101",
+      "val_acc": 0.8246,
+      "epoch": 18,
+      "parameters": 108334,
+      "seconds": 84.50722385942936
+    },
+    {
+      "name": "augmentation",
+      "run": "runs/augmentation_s101",
+      "val_acc": 0.8270000000000001,
+      "epoch": 22,
+      "parameters": 105922,
+      "seconds": 81.83931103348732
+    },
+    {
+      "name": "cosine",
+      "run": "runs/cosine_s101",
+      "val_acc": 0.8458,
+      "epoch": 23,
+      "parameters": 105922,
+      "seconds": 72.22007545828819
+    },
+    {
+      "name": "smoothing",
+      "run": "runs/smoothing_s101",
+      "val_acc": 0.8332,
+      "epoch": 22,
+      "parameters": 105922,
+      "seconds": 79.10031625628471
+    },
+    {
+      "name": "combined",
+      "run": "runs/combined_s101",
+      "val_acc": 0.8438,
+      "epoch": 24,
+      "parameters": 105922,
+      "seconds": 78.35395041108131
+    }
+  ],
+  "selected": {
+    "preset": "cosine",
+    "reason": "seed 101 validation accuracy, breaking ties with hard-label cross-entropy",
+    "combined_components": [
+      "cosine",
+      "smoothing"
+    ],
+    "primary_run": "runs/cosine_s101",
+    "reference_run": "runs/baseline_s101",
+    "representative_seed": 101
+  },
+  "groups": {
+    "baseline": {
+      "runs": [
+        "runs/baseline_s101",
+        "runs/baseline_s202",
+        "runs/baseline_s303"
+      ],
+      "val_mean": 0.8287333333333334,
+      "val_std": 0.0014468356276140155,
+      "test_mean": 0.8281333333333333,
+      "test_std": 0.0034501207708330147,
+      "val_acc": [
+        0.8304,
+        0.8280000000000001,
+        0.8278000000000001
+      ],
+      "test_acc": [
+        0.8247,
+        0.8281,
+        0.8316
+      ]
+    },
+    "selected": {
+      "runs": [
+        "runs/cosine_s101",
+        "runs/cosine_s202",
+        "runs/cosine_s303"
+      ],
+      "val_mean": 0.8452666666666667,
+      "val_std": 0.0014742229591664046,
+      "test_mean": 0.8445666666666667,
+      "test_std": 0.001778576209593914,
+      "val_acc": [
+        0.8458,
+        0.8436,
+        0.8464
+      ],
+      "test_acc": [
+        0.843,
+        0.8442,
+        0.8465
+      ]
+    }
+  },
+  "transfer": [
+    {
+      "name": "resnet-scratch",
+      "run": "runs/resnet-scratch_s101",
+      "val_acc": 0.5504,
+      "epoch": 10,
+      "parameters": 11181642,
+      "seconds": 64.82848121225834,
+      "test_acc": 0.5576
+    },
+    {
+      "name": "resnet-transfer",
+      "run": "runs/resnet-transfer_s101",
+      "val_acc": 0.8926000000000001,
+      "epoch": 9,
+      "parameters": 11181642,
+      "seconds": 63.33363252878189,
+      "test_acc": 0.8941
+    }
+  ]
+}

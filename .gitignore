@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pt
+data/*
+!data/split_seed314159.json
+wheelhouse/
+reproduce_9254/
+*.tar.gz
+*.zip

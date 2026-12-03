@@ -1,0 +1,149 @@
+{
+  "config": {
+    "architecture": "resnet18",
+    "pretrained": false,
+    "resolution": 64,
+    "normalization": "imagenet",
+    "augmentation": "basic",
+    "schedule": "cosine",
+    "smoothing": 0.0,
+    "lr": 0.001,
+    "train_scope": "all",
+    "preset": "resnet-scratch",
+    "seed": 101,
+    "split_seed": 314159,
+    "val_per_class": 500,
+    "epochs": 10,
+    "batch_size": 128,
+    "train_limit": null,
+    "weight_decay": 0.0005,
+    "device": "cuda",
+    "threads": 6
+  },
+  "split_sha256": "4bec421c80becae281dc2a73664c3076b0f730807fd9aa8e0c9832d1881dd924",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.423533561706543,
+      "train_acc": 0.48131111111111113,
+      "train_objective": 1.423533561706543,
+      "val_loss": 1.230138870239258,
+      "val_acc": 0.5624,
+      "lr": 0.001,
+      "seconds": 11.659139877010603
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.0415154166327583,
+      "train_acc": 0.6281777777777778,
+      "train_objective": 1.0415154166327583,
+      "val_loss": 1.212847100830078,
+      "val_acc": 0.5890000000000001,
+      "lr": 0.0009760176929846253,
+      "seconds": 10.296515760011971
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.8502700175815159,
+      "train_acc": 0.7009111111111112,
+      "train_objective": 0.8502700175815159,
+      "val_loss": 0.8471857513427735,
+      "val_acc": 0.7004,
+      "lr": 0.0009064183272437243,
+      "seconds": 9.702682731032837
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.7181071022033692,
+      "train_acc": 0.749,
+      "train_objective": 0.7181071022033692,
+      "val_loss": 0.7286760040283203,
+      "val_acc": 0.7466,
+      "lr": 0.0007980147736233119,
+      "seconds": 9.993248713959474
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6169528935750326,
+      "train_acc": 0.786,
+      "train_objective": 0.6169528935750326,
+      "val_loss": 0.6267955291748047,
+      "val_acc": 0.786,
+      "lr": 0.0006614183272437243,
+      "seconds": 9.86265683005331
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.5374427006191678,
+      "train_acc": 0.8123111111111111,
+      "train_objective": 0.5374427006191678,
+      "val_loss": 0.5472651641845704,
+      "val_acc": 0.8140000000000001,
+      "lr": 0.00051,
+      "seconds": 9.722977000987157
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.4727497924804688,
+      "train_acc": 0.8354444444444444,
+      "train_objective": 0.4727497924804688,
+      "val_loss": 0.5064700866699219,
+      "val_acc": 0.8322,
+      "lr": 0.0003585816727562758,
+      "seconds": 10.048163308005314
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.403161446762085,
+      "train_acc": 0.8605333333333334,
+      "train_objective": 0.403161446762085,
+      "val_loss": 0.48488238220214847,
+      "val_acc": 0.8424,
+      "lr": 0.0002219852263766882,
+      "seconds": 10.125473346037325
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.3596218264261882,
+      "train_acc": 0.8749333333333333,
+      "train_objective": 0.3596218264261882,
+      "val_loss": 0.44160974121093755,
+      "val_acc": 0.8550000000000001,
+      "lr": 0.0001135816727562758,
+      "seconds": 9.97666450199904
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.32527278188069664,
+      "train_acc": 0.8864888888888889,
+      "train_objective": 0.32527278188069664,
+      "val_loss": 0.4275552078247071,
+      "val_acc": 0.8594,
+      "lr": 4.3982307015374766e-05,
+      "seconds": 10.278210111020599
+    }
+  ],
+  "train_n": 45000,
+  "val_n": 5000,
+  "best_epoch": 10,
+  "best_val_acc": 0.8594,
+  "best_val_loss": 0.4275552078247071,
+  "seconds": 103.91114329500124,
+  "parameters": 11181642,
+  "trainable_parameters": 11181642,
+  "early_stop_replay": {
+    "patience": 5,
+    "min_delta": 0.001,
+    "stop_epoch": 10,
+    "best_epoch": 10,
+    "best_val_acc": 0.8594,
+    "epochs_saved": 0
+  },
+  "complete": true,
+  "environment": {
+    "python": "3.12.3",
+    "torch": "2.3.0+cu121",
+    "torchvision": "0.18.0+cu121",
+    "platform": "Linux-5.4.0-162-generic-x86_64-with-glibc2.35"
+  }
+}

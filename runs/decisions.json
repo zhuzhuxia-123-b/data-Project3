@@ -1,0 +1,29 @@
+{
+  "selected": {
+    "preset": "cosine",
+    "reason": "seed 101 validation accuracy, breaking ties with hard-label cross-entropy",
+    "combined_components": [
+      "cosine",
+      "smoothing"
+    ],
+    "primary_run": "runs/cosine_s101",
+    "reference_run": "runs/baseline_s101",
+    "representative_seed": 101
+  },
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "split_sha256": "4bec421c80becae281dc2a73664c3076b0f730807fd9aa8e0c9832d1881dd924",
+  "checkpoints": {
+    "runs/baseline_s101": "53c3fa1f0662d3455789d1da3c41b6e7af3d7135fb552ff93bf0024109c4022e",
+    "runs/baseline_s202": "7fe1de8e0ea00044aaea64afd87828e1e9a0c55c641b607e99d260227600328e",
+    "runs/baseline_s303": "43d7d1948ffe47aa59aaca6b49f627ebfe49d606c32327abff35f8bb3212fda8",
+    "runs/cosine_s101": "ad197e42ac2a2b203dfd1b7e18fa39888fa883a60b731419ffabf463c579db96",
+    "runs/cosine_s202": "d81c5dd78146e55b76128bb327da7c1f01572d2c88fc3423379e38ccf5fdd7a4",
+    "runs/cosine_s303": "c8f68d54c52ae61af651f4663ad58ffb0a17e884ca77c74b75637d12b89169d7",
+    "runs/resnet-scratch_s101": "e62473f7157a23f4b137678902d5ad07475b90809822590e11599bea1898baff",
+    "runs/resnet-transfer_s101": "fd2b6d6dfc6a31ff997f64811609ea2abedca3ee2851099c1f319d822e177a74"
+  }
+}
